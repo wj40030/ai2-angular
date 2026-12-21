@@ -1,0 +1,16 @@
+#frame {
+  border: 1px solid black;
+  padding: 15px;
+  margin: 10px;
+  width: fit-content;
+}
+
+a {
+  color: blue;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: red;
+}

@@ -1,0 +1,11 @@
+<div id="frame">
+  <div>Random component (max = {{ max }})</div>
+  <button (click)="btnClick()">Losuj</button>
+  @if (isSmallerThanHalf()) {
+    <span [class.green]="isSmallerThanHalf()">dolna poøowa wartości</span>
+  }
+
+  @if (!isSmallerThanHalf()) {
+    <span [class.red]="!isSmallerThanHalf()">górna poøowa wartości</span>
+  }
+</div>
